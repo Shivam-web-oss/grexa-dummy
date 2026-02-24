@@ -1,0 +1,8 @@
+export default function PlayIcon({ size = 20 }) {       
+    return (    
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+    <path d="M8 5v14l11-7z"/>
+  </svg>
+
+    )
+}
